@@ -1,0 +1,6 @@
+{
+  "name": "GraphSearch Visualizer 3D",
+  "description": "An interactive 3D platform to visualize and analyze uninformed search algorithms (BFS & DFS) on random graphs. View expanded nodes, step-by-step frontiers, and full sequence tables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

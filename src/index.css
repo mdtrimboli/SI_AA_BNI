@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-projection-bg: #ffffff;
+  --color-projection-ink: #000000;
+  --color-projection-accent: #2563eb;
+  --color-projection-dim: #e5e7eb;
+  --color-projection-muted: #6b7280;
+  --color-projection-surface: #f9fafb;
+  --color-projection-glass: rgba(255, 255, 255, 0.8);
+  
+  --font-projection-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-projection-mono: "JetBrains Mono", "Courier New", monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-projection-bg);
+    color: var(--color-projection-ink);
+    font-family: var(--font-projection-sans);
+  }
+}
+
+.projection-glass {
+  background: var(--color-projection-glass);
+  border: 1px solid var(--color-projection-dim);
+  backdrop-filter: blur(8px);
+}
+
+.projection-table-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.projection-table-container::-webkit-scrollbar-thumb {
+  background: var(--color-projection-dim);
+  border-radius: 3px;
+}
